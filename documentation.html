@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClipRoll - TikTok Style WordPress Theme Documentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .nav {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .nav a {
+            color: #ff6b9d;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav a:hover {
+            background: #ff6b9d;
+            color: white;
+        }
+        
+        .section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #ff6b9d;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #4ecdc4;
+            padding-bottom: 10px;
+        }
+        
+        .section h3 {
+            color: #333;
+            font-size: 1.5rem;
+            margin: 30px 0 15px 0;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+        }
+        
+        .section ul, .section ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .section li {
+            margin-bottom: 8px;
+        }
+        
+        .code-block {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        .warning {
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        .success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .feature-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #ff6b9d;
+        }
+        
+        .feature-card h4 {
+            color: #ff6b9d;
+            margin-bottom: 10px;
+        }
+        
+        .screenshot {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .table th, .table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        .table th {
+            background: #ff6b9d;
+            color: white;
+        }
+        
+        .table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        @media (max-width: 768px) {
+            .nav ul {
+                flex-direction: column;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h1>ClipRoll</h1>
+            <p>TikTok Style WordPress Theme - Complete Documentation</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <nav class="nav">
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#installation">Installation</a></li>
+                <li><a href="#demo-content">Demo Content</a></li>
+                <li><a href="#customization">Customization</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#video-upload">Video Upload</a></li>
+                <li><a href="#troubleshooting">Troubleshooting</a></li>
+                <li><a href="#support">Support</a></li>
+            </ul>
+        </nav>
+
+        <section id="overview" class="section">
+            <h2>Overview</h2>
+            <p>ClipRoll is a modern, mobile-first WordPress theme inspired by TikTok's sleek design and user experience. Perfect for video content creators, social media influencers, and anyone looking to create a TikTok-like platform.</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>🎨 Modern Design</h4>
+                    <p>Dark theme with TikTok-inspired color palette and smooth animations</p>
+                </div>
+                <div class="feature-card">
+                    <h4>📱 Mobile-First</h4>
+                    <p>Optimized for mobile devices with vertical video feed</p>
+                </div>
+                <div class="feature-card">
+                    <h4>🎥 Video-Focused</h4>
+                    <p>Custom post type for videos with auto-play and controls</p>
+                </div>
+                <div class="feature-card">
+                    <h4>⚡ Performance</h4>
+                    <p>Optimized for speed with lazy loading and infinite scroll</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="installation" class="section">
+            <h2>Installation</h2>
+            
+            <h3>Method 1: WordPress Admin Panel</h3>
+            <ol>
+                <li>Download the theme ZIP file</li>
+                <li>Go to <strong>Appearance > Themes</strong> in your WordPress admin</li>
+                <li>Click <strong>Add New</strong> then <strong>Upload Theme</strong></li>
+                <li>Choose the ClipRoll theme ZIP file and click <strong>Install Now</strong></li>
+                <li>Click <strong>Activate</strong> to activate the theme</li>
+            </ol>
+
+            <h3>Method 2: FTP Upload</h3>
+            <ol>
+                <li>Extract the theme files from the ZIP</li>
+                <li>Upload the <code>cliproll</code> folder to <code>/wp-content/themes/</code></li>
+                <li>Go to <strong>Appearance > Themes</strong> in WordPress admin</li>
+                <li>Find "ClipRoll" and click <strong>Activate</strong></li>
+            </ol>
+
+            <div class="highlight">
+                <strong>Note:</strong> Make sure your WordPress installation meets the minimum requirements:
+                <ul>
+                    <li>WordPress 5.0 or higher</li>
+                    <li>PHP 7.4 or higher</li>
+                    <li>MySQL 5.6 or higher</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="demo-content" class="section">
+            <h2>Demo Content Setup</h2>
+            
+            <p>After activating the theme, you'll see a notification to import demo content. This will set up your site with sample videos, categories, and pages.</p>
+
+            <h3>Importing Demo Content</h3>
+            <ol>
+                <li>Go to <strong>Appearance > Demo Setup</strong> in your WordPress admin</li>
+                <li>Click <strong>Import Demo Content</strong></li>
+                <li>Wait for the import to complete</li>
+                <li>Visit your site to see the demo content</li>
+            </ol>
+
+            <h3>What Gets Imported</h3>
+            <ul>
+                <li><strong>10 Sample Videos:</strong> Various categories with realistic stats</li>
+                <li><strong>Video Categories:</strong> Comedy, Dance, Food, Travel, Fashion, Fitness, Music, Education, Gaming, Lifestyle</li>
+                <li><strong>Sample Pages:</strong> About, Contact, Privacy Policy, Terms of Service</li>
+                <li><strong>Navigation Menu:</strong> Primary menu with main pages</li>
+            </ul>
+
+            <div class="success">
+                <strong>Tip:</strong> Demo content is only imported once. You can safely run the import multiple times without creating duplicates.
+            </div>
+        </section>
+
+        <section id="customization" class="section">
+            <h2>Customization</h2>
+            
+            <h3>Theme Customizer</h3>
+            <p>Go to <strong>Appearance > Customize</strong> to access all theme customization options:</p>
+
+            <h4>Colors</h4>
+            <ul>
+                <li><strong>Primary Color:</strong> Main accent color for buttons and highlights</li>
+                <li><strong>Secondary Color:</strong> Secondary accent color</li>
+                <li><strong>Background Color:</strong> Main background color</li>
+            </ul>
+
+            <h4>Typography</h4>
+            <ul>
+                <li><strong>Font Family:</strong> Choose between System Fonts, Google Fonts, or Custom Font</li>
+                <li><strong>Google Font:</strong> Select from popular Google Fonts (Inter, Poppins, Roboto, etc.)</li>
+            </ul>
+
+            <h4>Hero Section</h4>
+            <ul>
+                <li><strong>Show/Hide Hero:</strong> Toggle hero section visibility</li>
+                <li><strong>Hero Title:</strong> Customize the main heading</li>
+                <li><strong>Hero Subtitle:</strong> Customize the subtitle text</li>
+                <li><strong>CTA Button:</strong> Customize call-to-action button text and link</li>
+            </ul>
+
+            <h4>Video Settings</h4>
+            <ul>
+                <li><strong>Auto-play Videos:</strong> Enable/disable automatic video playback</li>
+                <li><strong>Videos per Page:</strong> Set number of videos to display (5-50)</li>
+                <li><strong>Show Video Stats:</strong> Display likes, comments, and shares count</li>
+            </ul>
+
+            <h4>Social Media</h4>
+            <p>Add your social media URLs for Facebook, Twitter, Instagram, YouTube, TikTok, LinkedIn, and Pinterest.</p>
+
+            <h4>Footer Settings</h4>
+            <ul>
+                <li><strong>Footer Text:</strong> Customize copyright and footer text</li>
+                <li><strong>Show Footer Widgets:</strong> Toggle footer widget areas</li>
+            </ul>
+
+            <h4>Performance</h4>
+            <ul>
+                <li><strong>Lazy Load Videos:</strong> Load videos only when in view</li>
+                <li><strong>Infinite Scroll:</strong> Automatically load more videos</li>
+            </ul>
+
+            <h3>Custom CSS</h3>
+            <p>Add custom CSS in <strong>Appearance > Customize > Additional CSS</strong>:</p>
+            <div class="code-block">
+/* Example: Change button colors */
+.cta-button {
+    background: linear-gradient(45deg, #your-color1, #your-color2);
+}
+
+/* Example: Custom video player styles */
+.video-player {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+            </div>
+        </section>
+
+        <section id="features" class="section">
+            <h2>Features</h2>
+            
+            <h3>Video Management</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Custom Post Type</td>
+                        <td>Dedicated 'Video' post type with custom fields</td>
+                    </tr>
+                    <tr>
+                        <td>Video Upload</td>
+                        <td>Support for self-hosted videos and external URLs</td>
+                    </tr>
+                    <tr>
+                        <td>Auto-play</td>
+                        <td>Videos automatically play when in viewport</td>
+                    </tr>
+                    <tr>
+                        <td>Video Controls</td>
+                        <td>Like, comment, share, and follow functionality</td>
+                    </tr>
+                    <tr>
+                        <td>Video Stats</td>
+                        <td>Display likes, comments, shares, and views count</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>User Features</h3>
+            <ul>
+                <li><strong>User Profiles:</strong> Custom user profiles with avatars</li>
+                <li><strong>Follow System:</strong> Users can follow each other</li>
+                <li><strong>Like System:</strong> Like and unlike videos with AJAX</li>
+                <li><strong>Comments:</strong> Full comment system with threading</li>
+                <li><strong>User Dashboard:</strong> Custom pages for user content</li>
+            </ul>
+
+            <h3>Layout Features</h3>
+            <ul>
+                <li><strong>Vertical Feed:</strong> TikTok-style vertical video feed for mobile</li>
+                <li><strong>Video Grid:</strong> Traditional grid layout for desktop</li>
+                <li><strong>Responsive Design:</strong> Mobile-first approach</li>
+                <li><strong>Infinite Scroll:</strong> Load more videos automatically</li>
+                <li><strong>Search Functionality:</strong> Advanced search with filters</li>
+            </ul>
+
+            <h3>Performance Features</h3>
+            <ul>
+                <li><strong>Lazy Loading:</strong> Optimized image and video loading</li>
+                <li><strong>Minified Assets:</strong> Compressed CSS and JavaScript</li>
+                <li><strong>Database Optimization:</strong> Automatic database cleanup</li>
+                <li><strong>Security Features:</strong> Built-in security enhancements</li>
+            </ul>
+        </section>
+
+        <section id="video-upload" class="section">
+            <h2>Video Upload Guide</h2>
+            
+            <h3>Creating Video Posts</h3>
+            <ol>
+                <li>Go to <strong>Videos > Add New</strong> in your WordPress admin</li>
+                <li>Enter a title and description for your video</li>
+                <li>Add a featured image (video thumbnail)</li>
+                <li>Use the <strong>Video Details</strong> meta box to add:
+                    <ul>
+                        <li><strong>Video URL:</strong> YouTube, TikTok, or other video platform URL</li>
+                        <li><strong>Video File:</strong> Upload a video file (MP4 recommended)</li>
+                    </ul>
+                </li>
+                <li>Set video statistics (likes, shares, views count)</li>
+                <li>Add categories and tags</li>
+                <li>Publish your video</li>
+            </ol>
+
+            <h3>Video Requirements</h3>
+            <div class="highlight">
+                <strong>Recommended Video Specifications:</strong>
+                <ul>
+                    <li><strong>Format:</strong> MP4 (H.264 codec)</li>
+                    <li><strong>Aspect Ratio:</strong> 9:16 (vertical) for best mobile experience</li>
+                    <li><strong>Resolution:</strong> 1080x1920 or higher</li>
+                    <li><strong>Duration:</strong> 15 seconds to 3 minutes</li>
+                    <li><strong>File Size:</strong> Maximum 100MB</li>
+                </ul>
+            </div>
+
+            <h3>Video Categories</h3>
+            <p>Organize your videos with categories and tags:</p>
+            <ul>
+                <li><strong>Categories:</strong> Main video categories (Comedy, Dance, Food, etc.)</li>
+                <li><strong>Tags:</strong> Specific keywords for better discovery</li>
+            </ul>
+
+            <h3>Video Statistics</h3>
+            <p>Track your video performance with built-in statistics:</p>
+            <ul>
+                <li><strong>Views:</strong> Number of times video was viewed</li>
+                <li><strong>Likes:</strong> Number of likes received</li>
+                <li><strong>Comments:</strong> Number of comments</li>
+                <li><strong>Shares:</strong> Number of shares</li>
+            </ul>
+        </section>
+
+        <section id="troubleshooting" class="section">
+            <h2>Troubleshooting</h2>
+            
+            <h3>Common Issues</h3>
+            
+            <h4>Videos Not Playing</h4>
+            <div class="warning">
+                <strong>Problem:</strong> Videos don't auto-play or show loading errors
+            </div>
+            <p><strong>Solutions:</strong></p>
+            <ul>
+                <li>Check if autoplay is enabled in theme customizer</li>
+                <li>Ensure video URLs are valid and accessible</li>
+                <li>Check browser autoplay policies (Chrome requires user interaction)</li>
+                <li>Verify video file format is supported (MP4 recommended)</li>
+            </ul>
+
+            <h4>Theme Not Activating</h4>
+            <div class="warning">
+                <strong>Problem:</strong> Theme won't activate or shows errors
+            </div>
+            <p><strong>Solutions:</strong></p>
+            <ul>
+                <li>Check WordPress version (requires 5.0+)</li>
+                <li>Verify PHP version (requires 7.4+)</li>
+                <li>Check file permissions on theme directory</li>
+                <li>Deactivate conflicting plugins</li>
+            </ul>
+
+            <h4>Slow Loading</h4>
+            <div class="warning">
+                <strong>Problem:</strong> Site loads slowly or videos buffer
+            </div>
+            <p><strong>Solutions:</strong></p>
+            <ul>
+                <li>Enable lazy loading in theme customizer</li>
+                <li>Optimize video file sizes</li>
+                <li>Use a caching plugin (WP Rocket, W3 Total Cache)</li>
+                <li>Enable CDN for faster delivery</li>
+            </ul>
+
+            <h4>Mobile Issues</h4>
+            <div class="warning">
+                <strong>Problem:</strong> Layout breaks on mobile devices
+            </div>
+            <p><strong>Solutions:</strong></p>
+            <ul>
+                <li>Clear browser cache</li>
+                <li>Check for conflicting mobile plugins</li>
+                <li>Test on different devices and browsers</li>
+                <li>Verify responsive settings in customizer</li>
+            </ul>
+
+            <h3>Performance Optimization</h3>
+            <div class="success">
+                <strong>Recommended Plugins for Performance:</strong>
+                <ul>
+                    <li><strong>WP Rocket:</strong> Caching and optimization</li>
+                    <li><strong>Smush:</strong> Image optimization</li>
+                    <li><strong>Autoptimize:</strong> CSS/JS optimization</li>
+                    <li><strong>ShortPixel:</strong> Image compression</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="support" class="section">
+            <h2>Support</h2>
+            
+            <h3>Getting Help</h3>
+            <p>If you need help with the ClipRoll theme, here are your options:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>📖 Documentation</h4>
+                    <p>This comprehensive guide covers all features and customization options</p>
+                </div>
+                <div class="feature-card">
+                    <h4>🔧 ThemeForest Support</h4>
+                    <p>Contact us through ThemeForest for technical support and questions</p>
+                </div>
+                <div class="feature-card">
+                    <h4>🐛 Bug Reports</h4>
+                    <p>Report bugs and issues through ThemeForest support system</p>
+                </div>
+                <div class="feature-card">
+                    <h4>💡 Feature Requests</h4>
+                    <p>Suggest new features and improvements for future updates</p>
+                </div>
+            </div>
+
+            <h3>Before Contacting Support</h3>
+            <p>Please check the following before reaching out:</p>
+            <ul>
+                <li>Read this documentation thoroughly</li>
+                <li>Check the troubleshooting section above</li>
+                <li>Test with a default WordPress theme</li>
+                <li>Disable all plugins to check for conflicts</li>
+                <li>Clear browser cache and cookies</li>
+            </ul>
+
+            <h3>System Requirements</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Minimum</th>
+                        <th>Recommended</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>WordPress</td>
+                        <td>5.0</td>
+                        <td>6.4+</td>
+                    </tr>
+                    <tr>
+                        <td>PHP</td>
+                        <td>7.4</td>
+                        <td>8.0+</td>
+                    </tr>
+                    <tr>
+                        <td>MySQL</td>
+                        <td>5.6</td>
+                        <td>8.0+</td>
+                    </tr>
+                    <tr>
+                        <td>Memory Limit</td>
+                        <td>64MB</td>
+                        <td>256MB+</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="highlight">
+                <strong>Thank you for choosing ClipRoll!</strong><br>
+                We hope this theme helps you create an amazing video-sharing platform. If you have any questions or need assistance, don't hesitate to reach out through ThemeForest support.
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Highlight current section in navigation
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('.section');
+            const navLinks = document.querySelectorAll('.nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html> 

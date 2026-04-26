@@ -1,0 +1,17 @@
+SCREENSHOT PLACEHOLDER
+
+This file indicates where the theme screenshot should be placed.
+
+For ThemeForest submission, you need to create a screenshot.png file that shows:
+- The theme in action with sample content
+- The dark TikTok-style design
+- Video grid layout
+- Hero section
+- Mobile-responsive design
+
+Recommended screenshot dimensions: 1200x900 pixels
+
+The screenshot should be named: screenshot.png
+And placed in the root directory of the theme.
+
+This screenshot will be displayed in the WordPress admin when users browse themes. 

@@ -1,0 +1,334 @@
+/**
+ * TikTok Style Theme - Editor Styles
+ * 
+ * @package TikTok_Style
+ */
+
+/* Editor Color Palette */
+:root {
+    --tiktok-pink: #fe2c55;
+    --tiktok-blue: #25f4ee;
+    --tiktok-dark: #121212;
+    --tiktok-gray: #2f2f2f;
+    --tiktok-light-gray: #8a8b91;
+    --tiktok-white: #ffffff;
+    --tiktok-black: #000000;
+    --tiktok-gradient: linear-gradient(45deg, var(--tiktok-pink), var(--tiktok-blue));
+}
+
+/* Editor Background */
+.editor-styles-wrapper {
+    background-color: var(--tiktok-dark);
+    color: var(--tiktok-white);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Typography */
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+    color: var(--tiktok-white);
+    font-weight: bold;
+}
+
+.editor-styles-wrapper h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.editor-styles-wrapper h2 {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+.editor-styles-wrapper h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.6rem;
+}
+
+/* Paragraphs */
+.editor-styles-wrapper p {
+    color: var(--tiktok-white);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Links */
+.editor-styles-wrapper a {
+    color: var(--tiktok-pink);
+    text-decoration: none;
+}
+
+.editor-styles-wrapper a:hover {
+    color: var(--tiktok-blue);
+}
+
+/* Buttons */
+.editor-styles-wrapper .wp-block-button .wp-block-button__link {
+    background: var(--tiktok-gradient);
+    color: var(--tiktok-white);
+    border-radius: 50px;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.editor-styles-wrapper .wp-block-button .wp-block-button__link:hover {
+    transform: translateY(-2px);
+}
+
+/* Images */
+.editor-styles-wrapper .wp-block-image img {
+    border-radius: 12px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Blockquotes */
+.editor-styles-wrapper blockquote {
+    border-left: 4px solid var(--tiktok-pink);
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+    font-style: italic;
+    color: var(--tiktok-light-gray);
+}
+
+/* Lists */
+.editor-styles-wrapper ul,
+.editor-styles-wrapper ol {
+    color: var(--tiktok-white);
+    margin-bottom: 1rem;
+}
+
+.editor-styles-wrapper li {
+    margin-bottom: 0.5rem;
+}
+
+/* Code */
+.editor-styles-wrapper code {
+    background: var(--tiktok-gray);
+    color: var(--tiktok-pink);
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.editor-styles-wrapper pre {
+    background: var(--tiktok-gray);
+    color: var(--tiktok-white);
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+/* Tables */
+.editor-styles-wrapper table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.editor-styles-wrapper th,
+.editor-styles-wrapper td {
+    border: 1px solid var(--tiktok-gray);
+    padding: 0.75rem;
+    text-align: left;
+}
+
+.editor-styles-wrapper th {
+    background: var(--tiktok-gray);
+    color: var(--tiktok-white);
+    font-weight: bold;
+}
+
+.editor-styles-wrapper td {
+    color: var(--tiktok-white);
+}
+
+/* Separator */
+.editor-styles-wrapper .wp-block-separator {
+    border: none;
+    height: 2px;
+    background: var(--tiktok-gradient);
+    margin: 2rem 0;
+}
+
+/* Pullquote */
+.editor-styles-wrapper .wp-block-pullquote {
+    border-left: 4px solid var(--tiktok-pink);
+    padding: 1rem 0 1rem 1.5rem;
+    margin: 2rem 0;
+    font-style: italic;
+    color: var(--tiktok-light-gray);
+}
+
+.editor-styles-wrapper .wp-block-pullquote cite {
+    color: var(--tiktok-pink);
+    font-weight: bold;
+}
+
+/* Video Block */
+.editor-styles-wrapper .wp-block-video {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Audio Block */
+.editor-styles-wrapper .wp-block-audio {
+    background: var(--tiktok-gray);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+/* File Block */
+.editor-styles-wrapper .wp-block-file {
+    background: var(--tiktok-gray);
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.editor-styles-wrapper .wp-block-file a {
+    color: var(--tiktok-pink);
+    text-decoration: none;
+}
+
+/* Gallery */
+.editor-styles-wrapper .wp-block-gallery {
+    margin: 2rem 0;
+}
+
+.editor-styles-wrapper .wp-block-gallery .blocks-gallery-item img {
+    border-radius: 8px;
+}
+
+/* Cover Block */
+.editor-styles-wrapper .wp-block-cover {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.editor-styles-wrapper .wp-block-cover .wp-block-cover__inner-container {
+    color: var(--tiktok-white);
+}
+
+/* Media & Text Block */
+.editor-styles-wrapper .wp-block-media-text {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Columns */
+.editor-styles-wrapper .wp-block-columns {
+    gap: 2rem;
+}
+
+.editor-styles-wrapper .wp-block-column {
+    color: var(--tiktok-white);
+}
+
+/* Group Block */
+.editor-styles-wrapper .wp-block-group {
+    background: var(--tiktok-gray);
+    border-radius: 12px;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+/* Spacer */
+.editor-styles-wrapper .wp-block-spacer {
+    background: transparent;
+}
+
+/* Custom Block Styles */
+.editor-styles-wrapper .is-style-tiktok-gradient {
+    background: var(--tiktok-gradient);
+    color: var(--tiktok-white);
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.editor-styles-wrapper .is-style-tiktok-card {
+    background: var(--tiktok-gray);
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid var(--tiktok-light-gray);
+}
+
+/* Focus States */
+.editor-styles-wrapper .block-editor-block-list__block:focus {
+    outline: 2px solid var(--tiktok-pink);
+    outline-offset: 2px;
+}
+
+/* Selection */
+.editor-styles-wrapper ::selection {
+    background: var(--tiktok-pink);
+    color: var(--tiktok-white);
+}
+
+/* Placeholder Text */
+.editor-styles-wrapper .block-editor-rich-text__placeholder {
+    color: var(--tiktok-light-gray);
+}
+
+/* Toolbar */
+.editor-styles-wrapper .block-editor-block-toolbar {
+    background: var(--tiktok-gray);
+    border: 1px solid var(--tiktok-light-gray);
+    border-radius: 8px;
+}
+
+/* Inserter */
+.editor-styles-wrapper .block-editor-inserter__menu {
+    background: var(--tiktok-dark);
+    border: 1px solid var(--tiktok-gray);
+    border-radius: 8px;
+}
+
+.editor-styles-wrapper .block-editor-inserter__menu-item {
+    color: var(--tiktok-white);
+}
+
+.editor-styles-wrapper .block-editor-inserter__menu-item:hover {
+    background: var(--tiktok-gray);
+}
+
+/* Block Patterns */
+.editor-styles-wrapper .block-editor-block-patterns-list__item {
+    background: var(--tiktok-gray);
+    border: 1px solid var(--tiktok-light-gray);
+    border-radius: 8px;
+}
+
+.editor-styles-wrapper .block-editor-block-patterns-list__item:hover {
+    border-color: var(--tiktok-pink);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .editor-styles-wrapper h1 {
+        font-size: 2rem;
+    }
+    
+    .editor-styles-wrapper h2 {
+        font-size: 1.5rem;
+    }
+    
+    .editor-styles-wrapper .wp-block-columns {
+        flex-direction: column;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .editor-styles-wrapper {
+        background-color: var(--tiktok-black);
+    }
+} 

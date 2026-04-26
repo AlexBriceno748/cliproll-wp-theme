@@ -1,0 +1,259 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 2,
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "tiktok-pink",
+                    "color": "#fe2c55",
+                    "name": "TikTok Pink"
+                },
+                {
+                    "slug": "tiktok-blue",
+                    "color": "#25f4ee",
+                    "name": "TikTok Blue"
+                },
+                {
+                    "slug": "tiktok-dark",
+                    "color": "#121212",
+                    "name": "TikTok Dark"
+                },
+                {
+                    "slug": "tiktok-gray",
+                    "color": "#2f2f2f",
+                    "name": "TikTok Gray"
+                },
+                {
+                    "slug": "tiktok-light-gray",
+                    "color": "#8a8b91",
+                    "name": "TikTok Light Gray"
+                },
+                {
+                    "slug": "tiktok-white",
+                    "color": "#ffffff",
+                    "name": "TikTok White"
+                },
+                {
+                    "slug": "tiktok-black",
+                    "color": "#000000",
+                    "name": "TikTok Black"
+                }
+            ],
+            "gradients": [
+                {
+                    "slug": "tiktok-gradient",
+                    "gradient": "linear-gradient(45deg, #fe2c55, #25f4ee)",
+                    "name": "TikTok Gradient"
+                }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif",
+                    "slug": "system",
+                    "name": "System Font"
+                }
+            ],
+            "fontSizes": [
+                {
+                    "slug": "small",
+                    "size": "14px",
+                    "name": "Small"
+                },
+                {
+                    "slug": "medium",
+                    "size": "16px",
+                    "name": "Medium"
+                },
+                {
+                    "slug": "large",
+                    "size": "18px",
+                    "name": "Large"
+                },
+                {
+                    "slug": "x-large",
+                    "size": "24px",
+                    "name": "Extra Large"
+                },
+                {
+                    "slug": "xx-large",
+                    "size": "32px",
+                    "name": "2X Large"
+                },
+                {
+                    "slug": "hero",
+                    "size": "48px",
+                    "name": "Hero"
+                }
+            ]
+        },
+        "spacing": {
+            "units": ["px", "em", "rem", "%", "vw", "vh"],
+            "spacingSizes": [
+                {
+                    "slug": "small",
+                    "size": "1rem",
+                    "name": "Small"
+                },
+                {
+                    "slug": "medium",
+                    "size": "2rem",
+                    "name": "Medium"
+                },
+                {
+                    "slug": "large",
+                    "size": "4rem",
+                    "name": "Large"
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "1200px",
+            "wideSize": "1400px"
+        },
+        "border": {
+            "radius": true,
+            "color": true,
+            "style": true,
+            "width": true
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--tiktok-dark)",
+            "text": "var(--tiktok-white)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--system)",
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "lineHeight": "1.6"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--tiktok-pink)"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--tiktok-blue)"
+                    }
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--tiktok-pink)",
+                    "text": "var(--tiktok-white)"
+                },
+                "border": {
+                    "radius": "50px"
+                },
+                "typography": {
+                    "fontWeight": "bold"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--tiktok-blue)"
+                    }
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--hero)",
+                    "fontWeight": "bold"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xx-large)",
+                    "fontWeight": "bold"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--x-large)",
+                    "fontWeight": "bold"
+                }
+            }
+        },
+        "blocks": {
+            "core/button": {
+                "color": {
+                    "background": "var(--tiktok-gradient)",
+                    "text": "var(--tiktok-white)"
+                },
+                "border": {
+                    "radius": "50px"
+                },
+                "typography": {
+                    "fontWeight": "bold"
+                }
+            },
+            "core/group": {
+                "color": {
+                    "background": "var(--tiktok-gray)"
+                },
+                "border": {
+                    "radius": "12px"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "2rem",
+                        "bottom": "2rem",
+                        "left": "2rem",
+                        "right": "2rem"
+                    }
+                }
+            },
+            "core/cover": {
+                "border": {
+                    "radius": "12px"
+                }
+            },
+            "core/image": {
+                "border": {
+                    "radius": "12px"
+                }
+            },
+            "core/video": {
+                "border": {
+                    "radius": "12px"
+                }
+            },
+            "core/separator": {
+                "color": {
+                    "background": "var(--tiktok-gradient)"
+                },
+                "border": {
+                    "width": "2px"
+                }
+            },
+            "core/quote": {
+                "border": {
+                    "left": {
+                        "color": "var(--tiktok-pink)",
+                        "width": "4px"
+                    }
+                },
+                "spacing": {
+                    "padding": {
+                        "left": "1.5rem"
+                    }
+                }
+            }
+        }
+    },
+    "templateParts": [
+        {
+            "name": "header",
+            "title": "Header",
+            "area": "header"
+        },
+        {
+            "name": "footer",
+            "title": "Footer",
+            "area": "footer"
+        }
+    ]
+} 
